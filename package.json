@@ -1,0 +1,56 @@
+{
+  "name": "@bwernsman/expo-emoji-keyboard",
+  "version": "1.0.0",
+  "description": "iOS text field that prefers the emoji keyboard.",
+  "keywords": [
+    "expo",
+    "react-native",
+    "emoji",
+    "keyboard",
+    "ios"
+  ],
+  "license": "MIT",
+  "author": "Ben Wernsman",
+  "homepage": "https://github.com/bwernsman/expo-emoji-keyboard#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bwernsman/expo-emoji-keyboard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bwernsman/expo-emoji-keyboard/issues"
+  },
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "build",
+    "src",
+    "ios",
+    "expo-module.config.json"
+  ],
+  "scripts": {
+    "build": "expo-module build",
+    "clean": "expo-module clean",
+    "lint": "expo-module lint",
+    "prepare": "expo-module prepare",
+    "prepublishOnly": "expo-module prepublishOnly",
+    "expo-module": "expo-module"
+  },
+  "peerDependencies": {
+    "expo": ">=58",
+    "react": ">=19",
+    "react-native": ">=0.88"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "eslint": "8.57.1",
+    "expo-module-scripts": "5.0.8",
+    "expo-modules-core": "58.0.26",
+    "prettier": "3",
+    "react": "19.3.0",
+    "react-native": "0.88.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
